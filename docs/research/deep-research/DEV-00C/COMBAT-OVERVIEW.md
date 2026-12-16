@@ -4,7 +4,7 @@
 
 - 기본 런은 지휘관·병력의 자동 진군과 자동 공격 위에 계약, 런 강화, 탭 및 스킬 개입을 얹는다. 처치와 퀘스트가 코인을 제공하고 귀환은 영구 성장으로 연결된다. 진행 거리, 화면의 카메라 위치, 포털 위치는 서로 다른 관찰값이다. [공식 가이드](https://www.rwtd.net/tutorial) · [전투 흐름](COMBAT-STATE-MACHINE.md)
 - 명계 가드 층 차감의 사례, 오버힐 상한과 표시, 도전의 소울·진화·존, 천추의 희귀 습격을 구체화했다. 일반 HP 피해식, 타깃 우선순위, 내부 스폰 스케줄, 동일 타격에서 가드와 HP가 바뀌는 순서에는 통제된 관측이 필요하다. [규칙 매트릭스](COMBAT-RULE-MATRIX.csv) · [산식 증거](FORMULA-EVIDENCE.csv)
-- 기존 DEV-00A 모드·기능 ID와 DEV-00B 화면 ID를 그대로 참조한다. [21개 모드 매트릭스](MODE-COMBAT-MATRIX.csv) · [A/B 교차 감사](COVERAGE-AUDIT.md)
+- 기존 DEV-00A 모드·기능 ID와 DEV-00B 화면 ID를 그대로 참조한다. [21개 모드 매트릭스](MODE-COMBAT-MATRIX.csv) · [모드별 초기 조건과 제약](MODE-COMBAT-SCOPE.csv) · [A/B 교차 감사](COVERAGE-AUDIT.md)
 - 신규 프로젝트의 시간·타깃·정렬·난수·저장·동시성 처리는 독자 후보로 정리했다. [결정론 제안](DETERMINISTIC-COMBAT.md) · [성능 가설](PERFORMANCE-ANALYSIS.md)
 
 ## 상태 해석
