@@ -27,6 +27,7 @@
 | SCREEN-COMBAT-006 | 하위 메뉴·탭 · 수동 이동·고정 표적 UI 후보 | UNVERIFIED | 탭 공격은 보이나 별도의 이동 패드·대상 고정 선택은 확인 못함 [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) [B102](https://www.talkandroid.com/wp-content/uploads/2023/06/Screenshot_20230622-004044-461x1024.jpg) [A11](https://wikiwiki.jp/rwtd_db/%E3%82%BF%E3%83%83%E3%83%97%E3%83%BB%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) |
 | SCREEN-COMBAT-007 | 오버레이 · 신규 알림과 메시지 윈도 | VERIFIED | 2.16 HUD 공략에 획득 메시지와 상단 알림, 메뉴 배지 예시 [S35](https://gamewith.jp/roguewithdead/594048) [B108](https://img.gamewith.jp/img/24656a95b1edca939eccea3349a2ae2a.png) [B114](https://img.gamewith.jp/img/7b7515ad62e6b6bb63e7b93a1d2c7b8f.png) |
 | SCREEN-COMBAT-008 | 오버레이 · 전투 화면 빠른 상자·전리품 | VERIFIED | 화면 옆 상자 아이콘과 카운트. 판본별 표시 위치 다름 [B108](https://img.gamewith.jp/img/24656a95b1edca939eccea3349a2ae2a.png) [B109](https://img.gamewith.jp/img/3a840ccd1a172a3a47d35bbf0ac27e8e.png) [S41](https://gamewith.jp/roguewithdead/545318) |
+| SCREEN-COMBAT-009 | 오버레이 · 천추편 신의 습격 안내 후보 | ESTIMATED | 신의 습격 중 출현·포기 가능 사례. 이벤트 전용 팝업 또는 전투 표시의 구분은 미확인 [A21](https://gamewith.jp/roguewithdead/537796) [S35](https://gamewith.jp/roguewithdead/594048) |
 
 ## 병사
 
@@ -41,6 +42,7 @@
 | SCREEN-RECRUIT-007 | 하위 메뉴·탭 · 일반 병사 정렬·필터 후보 | USER_VERIFICATION_REQUIRED | 영웅에는 실물 근거 존재, 일반 병사 화면의 동일 기능은 미확인 [S10](https://gamewith.jp/roguewithdead/555872) [B105](https://img.gamewith.jp/img/4e39807d62b28456f407123ebbf1c0cd.png) |
 | SCREEN-RECRUIT-008 | 하위 메뉴·탭 · 해고·교체·자동·복수 계약 후보 | USER_VERIFICATION_REQUIRED | 코인 추가 추첨 버튼 관찰. 자동·일괄·고용 교체의 근거는 미확인 [S10](https://gamewith.jp/roguewithdead/555872) [B106](https://img.gamewith.jp/img/e37e72a85606c757c388ebee5fd7cc2f.PNG) [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) |
 | SCREEN-RECRUIT-009 | 팝업 · 재추첨 광고 실패·취소 결과 후보 | USER_VERIFICATION_REQUIRED | 패치는 광고 실패 감소와 대체 광고를 언급하나 결과창 복귀 모습 미확인 [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) [S35](https://gamewith.jp/roguewithdead/594048) [S10](https://gamewith.jp/roguewithdead/555872) |
+| SCREEN-RECRUIT-010 | 하위 메뉴·탭 · 병사 일괄·자동 강화 후보 | USER_VERIFICATION_REQUIRED | 강화 수량 배수 x1 예시는 보인다. 자동·일괄 스킬/병종 강화의 독립 동작은 보류 [B105](https://img.gamewith.jp/img/4e39807d62b28456f407123ebbf1c0cd.png) [B108](https://img.gamewith.jp/img/24656a95b1edca939eccea3349a2ae2a.png) [B009](https://gamewith.jp/roguewithdead/565137) |
 
 ## 경제
 
@@ -49,7 +51,7 @@
 | SCREEN-ECONOMY-001 | 상위 탭 · 퀘스트 탭 | VERIFIED | 퀘스트 해금 후 목록에서 시작·레벨 강화 [B104](https://www.talkandroid.com/wp-content/uploads/2023/06/Screenshot_20230622-014729-1-461x1024.jpg) [B114](https://img.gamewith.jp/img/7b7515ad62e6b6bb63e7b93a1d2c7b8f.png) [S15](https://www.talkandroid.com/18559-rogue-with-the-dead-ultimate-walkthrough-and-gameplay-guide/) [S40](https://gamewith.jp/roguewithdead/503909) [S21](https://wikiwiki.jp/rwtd_db/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) |
 | SCREEN-ECONOMY-002 | 하위 메뉴·탭 · 퀘스트 자동화·단축 진입 | CORROBORATED | 퀘스트 탭 또는 상점의 해금과 단축 키·타이머가 관련됨 [S21](https://wikiwiki.jp/rwtd_db/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) [S40](https://gamewith.jp/roguewithdead/503909) [B002](https://gamewith.jp/roguewithdead/498088) |
 | SCREEN-ECONOMY-003 | 팝업 · 퀘스트 수령·완료 알림 후보 | USER_VERIFICATION_REQUIRED | 자동 결과 지급과 수동 수령 팝업을 구별. 현재 별도 수령 화면 미확인 [S21](https://wikiwiki.jp/rwtd_db/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) [S40](https://gamewith.jp/roguewithdead/503909) [S15](https://www.talkandroid.com/18559-rogue-with-the-dead-ultimate-walkthrough-and-gameplay-guide/) |
-| SCREEN-ECONOMY-004 | 상위 탭 · 요리 탭 | VERIFIED | 2023 영어와 일본어 이벤트 사례에 모두 탭 이름이 보임 [B104](https://www.talkandroid.com/wp-content/uploads/2023/06/Screenshot_20230622-014729-1-461x1024.jpg) [B114](https://img.gamewith.jp/img/7b7515ad62e6b6bb63e7b93a1d2c7b8f.png) [S15](https://www.talkandroid.com/18559-rogue-with-the-dead-ultimate-walkthrough-and-gameplay-guide/) |
+| SCREEN-ECONOMY-004 | 상위 탭 · 요리 탭 | VERIFIED | 2023 영어와 일본어 이벤트 사례에 모두 탭 이름이 보임 [B104](https://www.talkandroid.com/wp-content/uploads/2023/06/Screenshot_20230622-014729-1-461x1024.jpg) [B114](https://img.gamewith.jp/img/7b7515ad62e6b6bb63e7b93a1d2c7b8f.png) [B012](https://wikiwiki.jp/rwtd_db/%E6%96%99%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) |
 | SCREEN-ECONOMY-005 | 하위 메뉴·탭 · 소지 아이템·재화 상세 | ESTIMATED | 프로필의 상자 버튼으로 소지 아이템을 보는 공략 사례 [A16](https://gamewith.jp/roguewithdead/545456) [B115](https://img.gamewith.jp/img/d59ddc34502b5387a9ef3a64b055daf5.png) |
 | SCREEN-ECONOMY-006 | 팝업 · 방치 보상 정산 | CORROBORATED | 미접속 보너스 정산 사례, 방치 코인과 실제 오프라인 전투는 구별 [S40](https://gamewith.jp/roguewithdead/503909) [S41](https://gamewith.jp/roguewithdead/545318) [S15](https://www.talkandroid.com/18559-rogue-with-the-dead-ultimate-walkthrough-and-gameplay-guide/) |
 | SCREEN-ECONOMY-007 | 독립 화면 · 미션 목록 | VERIFIED | 일일·신핵력 등 미션 영역. 탭 위치와 구성은 버전·상태별 [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) [S35](https://gamewith.jp/roguewithdead/594048) [B003](https://gamewith.jp/roguewithdead/498302) |
@@ -154,5 +156,6 @@
 | SCREEN-SETTINGS-015 | 하위 메뉴·탭 · 신핵력 탭 | CORROBORATED | 통계와 전력 상세를 전환, 부문별 표시·임계 보상과 별개 [A16](https://gamewith.jp/roguewithdead/545456) [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) [S35](https://gamewith.jp/roguewithdead/594048) [B108](https://img.gamewith.jp/img/24656a95b1edca939eccea3349a2ae2a.png) |
 | SCREEN-SETTINGS-016 | 하위 메뉴·탭 · 칭호·프로필 아이콘 편집 | CORROBORATED | 프로필에서 획득한 칭호와 아이콘 목록 선택 [A16](https://gamewith.jp/roguewithdead/545456) [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) [S35](https://gamewith.jp/roguewithdead/594048) |
 | SCREEN-SETTINGS-017 | 하위 메뉴·탭 · 독립 숨겨진 메뉴 후보 | UNVERIFIED | 숨은 주점 서사는 알려졌으나 범용 비밀 메뉴는 확인 못함 [A45](https://gamewith.jp/roguewithdead/503908) [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) |
+| SCREEN-SETTINGS-018 | 하위 메뉴·탭 · 최초 계정 연결 안내 후보 | USER_VERIFICATION_REQUIRED | 기기 이전 및 사용자 ID 확인 경로는 알려져 있으나 신규 이용자에게 계정을 제시하는지는 미확인 [S37](https://rwtd-support.net/faq/ko/) [B002](https://gamewith.jp/roguewithdead/498088) [S08](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137) |
 
 [화면 매트릭스](SCREEN-MATRIX.csv) · [상태 매트릭스](SCREEN-STATE-MATRIX.csv) · [기능 대응 감사](FEATURE-UI-COVERAGE.csv)
