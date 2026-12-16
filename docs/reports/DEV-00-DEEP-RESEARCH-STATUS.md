@@ -1,0 +1,32 @@
+# DEV-00 심층 조사 상태
+
+- 전체 DEV-00: `DEEP_RESEARCH_IN_PROGRESS`
+- 이전 DEV-00A~00Q 문서와 결과: `PRELIMINARY_RESEARCH_COMPLETE`
+- 심층 DEV-00A: 조사 중
+- 심층 DEV-00B~00Q: 미착수
+
+예비 조사 문서와 [기존 완료 기록](DEV-00-COMPLETION.md)은 당시 결과로 보존한다. [DEV-01~16 로드맵](../roadmap/DEVELOPMENT-ROADMAP.md)은 잠정안이다. [확정 요구사항 25개](../requirements/USER-REQUIREMENTS.md)는 유지한다.
+
+2026-12-16 JST 시작 시점에 현재 체크아웃은 `C:/Users/cksgu/Desktop/Project-Idle-RPG`의 내장 NVMe였다. C: 볼륨 여유 29,731,737,600 B, 저장소 논리 파일 크기 합 285,923 B(.git 포함). 작업 트리는 깨끗하고 `dev/dev-00-research`의 로컬 및 원격은 `55b06a4`, main은 `769f182`였다. 기존 [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 OPEN/Draft였다. 프로젝트 파일과 임시 작업은 현재 저장소에만 둔다. Codex/OS에서 자체 생성하는 로그의 동작은 이 저장소가 직접 제어할 수 없다.
+
+| 단계 | 심층 상태 |
+|---|---|
+| DEV-00A 전체 기능 및 콘텐츠 | 조사 중 |
+| DEV-00B UI·메뉴·화면 전환 | 미착수 |
+| DEV-00C 전투 및 공식 | 미착수 |
+| DEV-00D 모집·비용·확률·정원 | 미착수 |
+| DEV-00E 경제·성장 | 미착수 |
+| DEV-00F 환생·아티팩트 | 미착수 |
+| DEV-00G 광고·과금 | 미착수 |
+| DEV-00H 타임어택·랭킹·보상 | 미착수 |
+| DEV-00I 에인헤랴르·장기 육성 | 미착수 |
+| DEV-00J 콘텐츠·해금 조건 | 미착수 |
+| DEV-00K 오프라인·자동화 | 미착수 |
+| DEV-00L 저장·계정 | 미착수 |
+| DEV-00M 그래픽·애니메이션·음악 | 미착수 |
+| DEV-00N 기술·서버 비용 | 미착수 |
+| DEV-00O 스토어·지식재산권 | 미착수 |
+| DEV-00P 종합 감사 | 미착수 |
+| DEV-00Q 최종 통합·로드맵 | 미착수 |
+
+DEV-00B 착수는 사용자 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
