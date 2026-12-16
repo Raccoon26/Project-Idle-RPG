@@ -24,3 +24,4 @@
 "R23","일반 플레이 오프라인 지원 우선 검토","DEV-03 DEV-04 DEV-07 DEV-08","비행기 모드에서 실행~환생 검증","docs/architecture/GAME-DESIGN.md","PLANNED"
 "R24","온라인 경쟁 콘텐츠 지원","DEV-09 DEV-10 DEV-11","연결·인증·재검증·정산","docs/architecture/GAME-DESIGN.md","PLANNED"
 "R25","개발 전 디자인 시안 제작 및 사용자 승인","DEV-01","사용자 명시 승인 뒤 구현 개시","docs/roadmap/DEVELOPMENT-ROADMAP.md","PLANNED"
+"OPS-CF-01","사용자 지정 Cloudflare Account ID 고정, 배포 전 검증, Free 우선, 유료 전환 승인, 다른 프로젝트 보호 및 비밀정보 비커밋","DEV-00N DEV-00Q","리소스 생성·배포 전에 인증된 실제 계정과 사용자 지정 ID의 일치 확인, 유료 플랜 승인 및 비밀정보 비커밋 검증","docs/requirements/USER-REQUIREMENTS.md","REQUIRED"
