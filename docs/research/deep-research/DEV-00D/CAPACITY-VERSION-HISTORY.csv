@@ -1,0 +1,7 @@
+"record_id","version_scope","initial_cap","published_or_candidate_max","permanent_addition","conditional_addition","conditions","source_ids","status","limits"
+"CAP-H01","v2.3.1","20","61","41","미확인","기본+기사 고용서30+방어5+미궁3+660km 3","S14","CORROBORATED","기재된 버전의 커뮤니티 명시값"
+"CAP-H02","하드 공략 빌드 미기재","20","66","41","5","61+영웅 대대지휘","D02","ESTIMATED","다른 정원 공략과 구조 비교; 공식 릴리스 상한 자료 아님"
+"CAP-H03","3.10.0","","","추가 +3","","원정의 근위 기사 휘장","S10 S26 S08","CORROBORATED","전체 최댓값을 3.10.0으로 단정하지 않음"
+"CAP-H04","3.10.4","20","69","44","5","20+30+3+5+3+3+5. 비편성 합64는 산술 파생","S10 D04 D15","CORROBORATED","GameWith 자료 스코프. 영웅까지 적용한 조합"
+"CAP-H05","명계 공략 빌드 미기재","","61","","","M10의 예시 계정 정원","C02","ESTIMATED","그 모드의 상수나 장비 완성 최대 아님"
+"CAP-H06","iOS 3.19.2 / Android 동등 설치 빌드 미확인","","","","","최신 기본·영구·조건부 최대 직접 확인 대기","S08 D17","USER_VERIFICATION_REQUIRED","72는 신규 비교 후보·원본 근거 없음"
