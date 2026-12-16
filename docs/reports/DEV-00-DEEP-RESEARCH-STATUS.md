@@ -5,7 +5,8 @@
 - 심층 DEV-00A: `READY_WITH_LIMITATIONS`
 - 심층 DEV-00B: `READY_WITH_LIMITATIONS`
 - 심층 DEV-00C: `READY_WITH_LIMITATIONS`
-- 심층 DEV-00D~00Q: 미착수
+- 심층 DEV-00D: `READY_WITH_LIMITATIONS`
+- 심층 DEV-00E~00Q: 미착수
 
 예비 조사 문서와 [기존 완료 기록](DEV-00-COMPLETION.md)은 당시 결과로 보존한다. [DEV-01~16 로드맵](../roadmap/DEVELOPMENT-ROADMAP.md)은 잠정안이다. [확정 요구사항 25개](../requirements/USER-REQUIREMENTS.md)는 유지한다.
 
@@ -16,7 +17,7 @@
 | DEV-00A 전체 기능 및 콘텐츠 | READY_WITH_LIMITATIONS |
 | DEV-00B UI·메뉴·화면 전환 | READY_WITH_LIMITATIONS |
 | DEV-00C 전투 및 공식 | READY_WITH_LIMITATIONS |
-| DEV-00D 모집·비용·확률·정원 | 미착수 |
+| DEV-00D 모집·비용·확률·정원 | READY_WITH_LIMITATIONS |
 | DEV-00E 경제·성장 | 미착수 |
 | DEV-00F 환생·아티팩트 | 미착수 |
 | DEV-00G 광고·과금 | 미착수 |
@@ -31,10 +32,14 @@
 | DEV-00P 종합 감사 | 미착수 |
 | DEV-00Q 최종 통합·로드맵 | 미착수 |
 
-DEV-00D부터 각 단계는 사용자의 별도 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
+DEV-00E부터 각 단계는 사용자의 별도 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
 
 [DEV-00A 완료 보고](../research/deep-research/DEV-00A/DEV-00A-COMPLETION.md) · [기능 매트릭스](../research/deep-research/DEV-00A/FEATURE-MATRIX.csv) · [후속 연구 대기열](../research/deep-research/DEV-00A/FOLLOW-UP-RESEARCH.csv)
 
 [DEV-00B 완료 보고](../research/deep-research/DEV-00B/DEV-00B-COMPLETION.md) · [화면 매트릭스](../research/deep-research/DEV-00B/SCREEN-MATRIX.csv) · [UI 후속 연구](../research/deep-research/DEV-00B/FOLLOW-UP-RESEARCH.csv)
 
 [DEV-00C 완료 보고](../research/deep-research/DEV-00C/DEV-00C-COMPLETION.md) · [전투 규칙 매트릭스](../research/deep-research/DEV-00C/COMBAT-RULE-MATRIX.csv) · [전투 후속 연구](../research/deep-research/DEV-00C/FOLLOW-UP-RESEARCH.csv)
+
+DEV-00D는 사용자 지정 체크아웃 `E:/Project-Idle-RPG`에서 로컬과 원격이 일치한 `956e474`를 기준으로 진행했다. 3.10.4의 기초 20·조건부 확장 69 및 공개 첫 가격 500코인을 기록했고, 명계의 감옥 공개 후기 비용 구간과 등급 확률을 검산했다. 최신 정원, 공통 비용식, 병종별 표시 확률, 광고 실패 및 해고는 직접 확인을 기다린다. 50명과 코인 추가 계약은 신규 설계 후보로 유지한다.
+
+[DEV-00D 완료 보고](../research/deep-research/DEV-00D/DEV-00D-COMPLETION.md) · [모집 규칙](../research/deep-research/DEV-00D/RECRUITMENT-RULE-MATRIX.csv) · [독립 감사](../research/deep-research/DEV-00D/COVERAGE-AUDIT.md)
