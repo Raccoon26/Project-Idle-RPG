@@ -7,7 +7,8 @@
 - 심층 DEV-00C: `READY_WITH_LIMITATIONS`
 - 심층 DEV-00D: `READY_WITH_LIMITATIONS`
 - 심층 DEV-00E: `READY_WITH_LIMITATIONS`
-- 심층 DEV-00F~00Q: 미착수
+- 심층 DEV-00F: `READY_WITH_LIMITATIONS`
+- 심층 DEV-00G~00Q: 미착수
 
 예비 조사 문서와 [기존 완료 기록](DEV-00-COMPLETION.md)은 당시 결과로 보존한다. [DEV-01~16 로드맵](../roadmap/DEVELOPMENT-ROADMAP.md)은 잠정안이다. [확정 요구사항 25개](../requirements/USER-REQUIREMENTS.md)는 유지한다.
 
@@ -20,7 +21,7 @@
 | DEV-00C 전투 및 공식 | READY_WITH_LIMITATIONS |
 | DEV-00D 모집·비용·확률·정원 | READY_WITH_LIMITATIONS |
 | DEV-00E 경제·성장 | READY_WITH_LIMITATIONS |
-| DEV-00F 환생·아티팩트 | 미착수 |
+| DEV-00F 환생·아티팩트 | READY_WITH_LIMITATIONS |
 | DEV-00G 광고·과금 | 미착수 |
 | DEV-00H 타임어택·랭킹·보상 | 미착수 |
 | DEV-00I 에인헤랴르·장기 육성 | 미착수 |
@@ -33,7 +34,7 @@
 | DEV-00P 종합 감사 | 미착수 |
 | DEV-00Q 최종 통합·로드맵 | 미착수 |
 
-DEV-00F부터 각 단계는 사용자의 별도 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
+DEV-00G부터 각 단계는 사용자의 별도 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
 
 [DEV-00A 완료 보고](../research/deep-research/DEV-00A/DEV-00A-COMPLETION.md) · [기능 매트릭스](../research/deep-research/DEV-00A/FEATURE-MATRIX.csv) · [후속 연구 대기열](../research/deep-research/DEV-00A/FOLLOW-UP-RESEARCH.csv)
 
@@ -48,3 +49,7 @@ DEV-00D는 사용자 지정 체크아웃 `E:/Project-Idle-RPG`에서 로컬과 �
 DEV-00E는 승인된 USB 체크아웃 `E:/Project-Idle-RPG`의 `7372585`에서 시작했다. D-F01의 가격·차감·만석 검토, 21개 모드의 재화, 퀘스트·강화·환생 경제와 독자 3종 모델을 비교했다. 600초 경쟁, 365일 장기 성장, 민감도 22건을 재현했다. 원본 최신 비용·오프라인·기간별 효과의 정확식과 신규 정원·상수는 검증 또는 승인 대기다.
 
 [DEV-00E 완료 보고](../research/deep-research/DEV-00E/DEV-00E-COMPLETION.md) · [경제 규칙](../research/deep-research/DEV-00E/ECONOMY-RULE-MATRIX.csv) · [독립 감사](../research/deep-research/DEV-00E/COVERAGE-AUDIT.md)
+
+DEV-00F는 승인된 USB 체크아웃 `E:/Project-Idle-RPG`의 `feef324`에서 진행했다. 귀환·환생 규칙 38건, 보존 상태 27건, 기존 모드 21개를 대조하고, 4개 장기 모델·18개 수집 조합·18개 귀환 전략 조합·20개 민감도 계산을 검증했다. DEV-00E 표의 빈 33개 셀을 원본 CSV에서 복구했다. F-D는 하루 30분 365일에 59마크를 남겼지만 5년까지 24단계에서 정체했다. 장기 잉여와 실질 진전, 상수, 실기 확인은 후속 검토 사항이다. DEV-00G는 별도 승인 대기다.
+
+[DEV-00F 완료 보고](../research/deep-research/DEV-00F/DEV-00F-COMPLETION.md) · [귀환·환생 규칙](../research/deep-research/DEV-00F/REBIRTH-RULE-MATRIX.csv) · [독립 감사](../research/deep-research/DEV-00F/COVERAGE-AUDIT.md) · [후속 연구](../research/deep-research/DEV-00F/FOLLOW-UP-RESEARCH.csv)
