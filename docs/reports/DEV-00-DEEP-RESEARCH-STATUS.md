@@ -2,7 +2,7 @@
 
 - 전체 DEV-00: `DEEP_RESEARCH_IN_PROGRESS`
 - 이전 DEV-00A~00Q 문서와 결과: `PRELIMINARY_RESEARCH_COMPLETE`
-- 심층 DEV-00A: 조사 중
+- 심층 DEV-00A: `READY_WITH_LIMITATIONS`
 - 심층 DEV-00B~00Q: 미착수
 
 예비 조사 문서와 [기존 완료 기록](DEV-00-COMPLETION.md)은 당시 결과로 보존한다. [DEV-01~16 로드맵](../roadmap/DEVELOPMENT-ROADMAP.md)은 잠정안이다. [확정 요구사항 25개](../requirements/USER-REQUIREMENTS.md)는 유지한다.
@@ -11,7 +11,7 @@
 
 | 단계 | 심층 상태 |
 |---|---|
-| DEV-00A 전체 기능 및 콘텐츠 | 조사 중 |
+| DEV-00A 전체 기능 및 콘텐츠 | READY_WITH_LIMITATIONS |
 | DEV-00B UI·메뉴·화면 전환 | 미착수 |
 | DEV-00C 전투 및 공식 | 미착수 |
 | DEV-00D 모집·비용·확률·정원 | 미착수 |
@@ -30,3 +30,5 @@
 | DEV-00Q 최종 통합·로드맵 | 미착수 |
 
 DEV-00B 착수는 사용자 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
+
+[DEV-00A 완료 보고](../research/deep-research/DEV-00A/DEV-00A-COMPLETION.md) · [기능 매트릭스](../research/deep-research/DEV-00A/FEATURE-MATRIX.csv) · [후속 연구 대기열](../research/deep-research/DEV-00A/FOLLOW-UP-RESEARCH.csv)
