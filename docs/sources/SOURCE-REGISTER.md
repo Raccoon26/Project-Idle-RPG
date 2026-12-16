@@ -40,6 +40,12 @@
 | S34 | [GameWith You 모드 공략](https://gamewith.jp/roguewithdead/503191) | 편집 | 미표기 |
 | S35 | [GameWith 이전 업데이트](https://gamewith.jp/roguewithdead/594048) | 편집 | 패치별 |
 | S36 | [room6 NEXT JOURNEY 공지 및 공식 X 계정 표기](https://prtimes.jp/main/html/rd/p/000000155.000045335.html) | 공식 | 2026·버전 미표기 |
+| S37 | [한국어 공식 FAQ](https://rwtd-support.net/faq/ko/) | 공식 | 미표기 |
+| S38 | [거울편 후반 공략 영상 설명](https://www.youtube.com/watch?v=pbw15Zo45Pc) | 커뮤니티 | 2025-07-11·버전 미표기 |
+| S39 | [DB 위키 상자·보상 표](https://wikiwiki.jp/rwtd_db/%E5%AE%9D%E7%AE%B1%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) | 커뮤니티 | 미표기 |
+| S40 | [GameWith 코인과 방치 보상](https://gamewith.jp/roguewithdead/503909) | 편집 | 미표기 |
+| S41 | [GameWith 다이아 및 미션｜타임어택 해금](https://gamewith.jp/roguewithdead/545318) | 편집 | 미표기 |
+| S42 | [별도 일본 위키 코인과 퀘스트](https://wikiwiki.jp/rwd/%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%A8%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88) | 커뮤니티 | 미표기 |
 | T01 | [Workers 요금](https://developers.cloudflare.com/workers/platform/pricing/) | 공식 | 해당 없음 |
 | T02 | [Workers 제한](https://developers.cloudflare.com/workers/platform/limits/) | 공식 | 해당 없음 |
 | T03 | [D1 요금](https://developers.cloudflare.com/d1/platform/pricing/) | 공식 | 해당 없음 |
@@ -61,6 +67,7 @@
 | T19 | [StoreKit](https://developer.apple.com/documentation/storekit/) | 공식 | 현재 문서 |
 | T20 | [Google Play Billing 연동](https://developer.android.com/google/play/billing/integrate) | 공식 | 현재 문서 |
 | T21 | [AdMob UMP iOS](https://developers.google.com/admob/ios/privacy) | 공식 | 현재 문서 |
+| T22 | [Godot MIT 라이선스](https://godotengine.org/license/) | 공식 | 현재 문서 |
 | P01 | [Apple App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) | 공식 | 현재 정책 |
 | P02 | [Google Play 정책 센터](https://play.google/developer-content-policy/) | 공식 | 현재 정책 |
 | P03 | [Google Play 지식재산권](https://support.google.com/googleplay/android-developer/answer/9888072) | 공식 | 현재 정책 |
@@ -68,3 +75,7 @@
 | P05 | [Google Play 계정 삭제](https://support.google.com/googleplay/android-developer/answer/13327111) | 공식 | 현재 정책 |
 | P06 | [OpenAI 이용약관](https://openai.com/policies/terms-of-use/) | 공식 | 열람본 |
 | P07 | [미국 저작권청 Circular 33](https://www.copyright.gov/circs/circ33.pdf) | 공식 | 일반 설명 |
+| P08 | [Google Play 광고](https://support.google.com/googleplay/android-developer/answer/9857753) | 공식 | 현재 정책 |
+| P09 | [Google Play 사칭](https://support.google.com/googleplay/android-developer/answer/9888374) | 공식 | 현재 정책 |
+| P10 | [Google Play Families](https://support.google.com/googleplay/android-developer/answer/9893335) | 공식 | 현재 정책 |
+| P11 | [Google Play 사용자 데이터](https://support.google.com/googleplay/android-developer/answer/10144311) | 공식 | 현재 정책 |

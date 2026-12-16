@@ -8,7 +8,7 @@
 "A07","DEV-00A","초반 모집·퀘스트 안내","CORROBORATED","S15 S19","docs/research/DEV-00A-game-overview.md"
 "A08","DEV-00A","영구 해금·모드","CORROBORATED","S13 S34","docs/research/DEV-00A-game-overview.md"
 "A09","DEV-00A","도감·몬스터 기록","VERIFIED","S08 S28","docs/research/DEV-00A-game-overview.md"
-"A10","DEV-00A","탄생 업적·프로필 타이틀 및 미션","VERIFIED","S08","docs/research/DEV-00A-game-overview.md"
+"A10","DEV-00A","업적·프로필 타이틀 및 미션","VERIFIED","S08","docs/research/DEV-00A-game-overview.md"
 "A11","DEV-00A","시즌 이벤트","VERIFIED","S04 S08","docs/research/DEV-00A-game-overview.md"
 "A12","DEV-00A","원본 최신 화면 전체","USER_VERIFICATION_REQUIRED","S15 U01","docs/research/DEV-00A-game-overview.md"
 "B01","DEV-00B","계약 결과·확률 UI","CORROBORATED","S10 S12 S14","docs/research/DEV-00B-ui-structure.md"

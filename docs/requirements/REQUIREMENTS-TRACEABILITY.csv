@@ -15,7 +15,7 @@
 "R14","전체 유효 참가자 대비 상위 백분율 표시","DEV-10 DEV-11","전체 성공 계정 분모, 동점, 0/1명","docs/architecture/GAME-DESIGN.md","PLANNED"
 "R15","경쟁 성적별 차등 보상","DEV-11","정확 경계와 중복 지급 불가","docs/architecture/GAME-DESIGN.md","PLANNED"
 "R16","원본 광고 및 과금 구조 참고","DEV-12","보상형 및 편의 IAP 검증","docs/architecture/GAME-DESIGN.md","PLANNED"
-"R17","독자 캐릭터 및 몬스터 디자인","DEV-01 DEV-13","시안·및 권리 기록 승인","docs/architecture/GAME-DESIGN.md","PLANNED"
+"R17","독자 캐릭터 및 몬스터 디자인","DEV-01 DEV-13","시안 및 권리 기록 승인","docs/architecture/GAME-DESIGN.md","PLANNED"
 "R18","독자 16비트풍 픽셀아트","DEV-01 DEV-13","팔레트·스케일·가독성·권리","docs/architecture/GAME-DESIGN.md","PLANNED"
 "R19","독자 16비트풍 BGM 및 효과음","DEV-01 DEV-13","루프·효과음·원천 파일 권리","docs/architecture/GAME-DESIGN.md","PLANNED"
 "R20","ChatGPT 및 Codex 그래픽과 음악 제작 활용","DEV-13","브리프·편집·재현 검수 기록","docs/architecture/GAME-DESIGN.md","PLANNED"

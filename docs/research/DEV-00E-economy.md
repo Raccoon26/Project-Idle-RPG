@@ -11,6 +11,8 @@
 
 신규 설계는 런 골드, 영구 재화, 경쟁 보상 원장부터 시작한다. 모집 단조 증가, 퀘스트 투자 회수 시간, 정체 구간, 환생 보상, 정수 기반 큰 수 표현은 [게임 설계](../architecture/GAME-DESIGN.md)의 실험식으로 다룬다.
 
+별도 코인 공략에서도 환생 시 코인·강화 초기화, 거리·시간·퀘스트 상태에 따른 방치 코인을 설명한다. 커뮤니티 가이드는 방치 코인과 자동 퀘스트 지급이 별도로 보인다고 보고한다(CORROBORATED · S40 S42).
+
 ## 기능 매트릭스 연결
 
 | 항목 | 상태 | 근거 |
@@ -38,3 +40,5 @@
 - S32 [일본 DB 위키 보스](https://wikiwiki.jp/rwtd_db/%E5%BC%B7%E3%81%84%E3%83%9C%E3%82%B9%E3%81%A8%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9)
 - S33 [일본 DB 위키 숲 방어전](https://wikiwiki.jp/rwtd_db/%E6%A3%AE%E3%81%AE%E9%98%B2%E8%A1%9B%E6%88%A6)
 - S34 [GameWith You 모드 공략](https://gamewith.jp/roguewithdead/503191)
+- S40 [GameWith 코인과 방치 보상](https://gamewith.jp/roguewithdead/503909)
+- S42 [별도 일본 위키 코인과 퀘스트](https://wikiwiki.jp/rwd/%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%A8%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88)

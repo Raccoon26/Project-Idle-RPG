@@ -11,6 +11,8 @@
 
 신규 프로젝트는 앱 로컬 세이브와 온라인 경쟁 계정을 선택적으로 연결한다. 로컬 자동 저장·버전 마이그레이션, 소유 데이터 삭제, 계정 연결 해제, 스토어 복원 규칙은 [기술 설계](../architecture/TECHNICAL-ARCHITECTURE.md) 참조.
 
+한국어와 영어 공식 FAQ는 같은 지원 주체의 번역판으로 활용했다. 현재 저장 방식에서 서로 다른 버전의 클라이언트가 덮어쓰는 동작은 U14의 검증 범위에 남는다.
+
 ## 기능 매트릭스 연결
 
 | 항목 | 상태 | 근거 |
@@ -27,3 +29,4 @@
 - S08 [미국 App Store 설명·패치·IAP](https://apps.apple.com/us/app/rogue-with-the-dead-idle-rpg/id1515542137)
 - S09 [Google Play 미국 등록 정보](https://play.google.com/store/apps/details?id=net.room6.horizon&hl=en_US)
 - S31 [room6 일본 이용약관](https://www.rwtd.net/terms-of-service-ja)
+- S37 [한국어 공식 FAQ](https://rwtd-support.net/faq/ko/)

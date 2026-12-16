@@ -2,7 +2,7 @@
 
 | 선택지 | 비교 |
 |---|---|
-| Godot 4 | 2D UI와 경량 워크플로우 후보. Android export 환경과 iOS macOS/Xcode 필요(T10 T11). AdMob 및 IAP 플러그인 호환·유지보수에 실기기 검증 선행. |
+| Godot 4 | MIT 라이선스의 2D UI와 경량 워크플로우 후보(T22). Android export 환경과 iOS macOS/Xcode 필요(T10 T11). AdMob 및 IAP 플러그인 호환·유지보수에 실기기 검증 선행. |
 | Unity | 모바일 상대적으로 성숙한 SDK 생태계. 개발 환경과 메모리·빌드 체급은 실측 비교. 2024 공식 발표의 Runtime Fee 취소 및 Personal 20만 USD 한도(T12)는 채택 시 최신 계약 확인. |
 | Defold | 모바일 가능한 2D 후보. iOS 번들링 Mac 조건(T13). UI 운영과 확장 모듈 유지보수, 크로스 타깃 결정론 테스트 비용을 검증. |
 
@@ -44,3 +44,4 @@ Workers 무료 10ms는 완전한 재현의 보장이 아니다. 10Hz 600초는 6
 - T11 [Godot Android 내보내기](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html)
 - T12 [Unity Runtime Fee 취소 발표](https://unity.com/blog/unity-is-canceling-the-runtime-fee)
 - T13 [Defold iOS 매뉴얼](https://defold.com/manuals/ios/)
+- T22 [Godot MIT 라이선스](https://godotengine.org/license/)

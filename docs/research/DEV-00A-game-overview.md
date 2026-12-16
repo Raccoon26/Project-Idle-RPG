@@ -26,7 +26,7 @@
 | 초반 모집·퀘스트 안내 | CORROBORATED | S15 S19 |
 | 영구 해금·모드 | CORROBORATED | S13 S34 |
 | 도감·몬스터 기록 | VERIFIED | S08 S28 |
-| 탄생 업적·프로필 타이틀 및 미션 | VERIFIED | S08 |
+| 업적·프로필 타이틀 및 미션 | VERIFIED | S08 |
 | 시즌 이벤트 | VERIFIED | S04 S08 |
 | 원본 최신 화면 전체 | USER_VERIFICATION_REQUIRED | S15 U01 |
 

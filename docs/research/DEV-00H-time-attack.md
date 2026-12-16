@@ -10,6 +10,8 @@
 
 신규 게임에서는 매일 600초, 공통 조건, 승인된 기록의 참가 계정 단위 최고 점수, 최종 백분율, 차등 보상을 제공한다. 정확한 분모, 동점, 재도전·수령·안티치트·운영비는 [게임 설계](../architecture/GAME-DESIGN.md) 및 [서버비](../architecture/SERVER-COST-ESTIMATION.md) 참조.
 
+독립 공략 S41은 나침반 해금과 일일 보상의 존재를 보강한다. 공략의 일일 광고 미션 정보만으로 경쟁 중 광고 허용을 판정할 수 없다.
+
 ## 기능 매트릭스 연결
 
 | 항목 | 상태 | 근거 |
@@ -24,3 +26,4 @@
 
 - S05 [일본 FAQ](https://rwtd-support.net/faq/ja/)
 - S13 [일본 DB 위키 랭킹](https://wikiwiki.jp/rwtd_db/%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0)
+- S41 [GameWith 다이아 및 미션｜타임어택 해금](https://gamewith.jp/roguewithdead/545318)
