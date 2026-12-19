@@ -1,0 +1,8 @@
+"id","description","actual","expected","pass"
+"I-BND-01","exclusive battle or expedition","true","true","PASS"
+"I-BND-02","uncompleted mission claim","0","0","PASS"
+"I-BND-03","idempotent reward","7","7","PASS"
+"I-BND-04","idempotent inheritance","100","100","PASS"
+"I-BND-05","conserved XP","20","20","PASS"
+"I-BND-06","no overdraft","0","0","PASS"
+"I-BND-07","fixed competition ignores account bonuses","{""seed"":42,""hero"":""common"",""level"":1,""skin"":""standard""}","{""seed"":42,""hero"":""common"",""level"":1,""skin"":""standard""}","PASS"

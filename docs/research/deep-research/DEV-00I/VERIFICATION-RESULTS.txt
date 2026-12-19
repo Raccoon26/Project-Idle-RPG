@@ -1,0 +1,12 @@
+PASS 41 required deliverables and CSV widths
+  local links 115, nonempty Markdown table rows 269
+PASS source registry, scope, rules and links
+PASS legacy 25 features, 15 screens, 9 handoffs, R01–25 and OPS-CF-01
+PASS fixed seed results: independent probability and conservation
+PASS capacity, progression and slot model arithmetic
+PASS long-term acquisitions, balances, state and power shares
+PASS expedition time, pending, loot and XP
+PASS Free and paid volume, cost and synthetic boundary
+PASS legacy tracked files preserved and current checkout scope
+PASS seven CSVs reproduce canonical LF bytes in repo .tmp
+PASS independent documentation/arithmetic audit, 2586 simulated rows; live game/server checks pending.

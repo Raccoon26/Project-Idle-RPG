@@ -10,7 +10,8 @@
 - 심층 DEV-00F: `READY_WITH_LIMITATIONS`
 - 심층 DEV-00G: `READY_WITH_LIMITATIONS`
 - 심층 DEV-00H: `READY_WITH_LIMITATIONS`
-- 심층 DEV-00I~00Q: 미착수
+- 심층 DEV-00I: `READY_WITH_LIMITATIONS`
+- 심층 DEV-00J~00Q: 미착수
 
 예비 조사 문서와 [기존 완료 기록](DEV-00-COMPLETION.md)은 당시 결과로 보존한다. [DEV-01~16 로드맵](../roadmap/DEVELOPMENT-ROADMAP.md)은 잠정안이다. [확정 요구사항 25개](../requirements/USER-REQUIREMENTS.md)는 유지한다.
 
@@ -26,7 +27,7 @@
 | DEV-00F 환생·아티팩트 | READY_WITH_LIMITATIONS |
 | DEV-00G 광고·과금 | READY_WITH_LIMITATIONS |
 | DEV-00H 타임어택·랭킹·보상 | READY_WITH_LIMITATIONS |
-| DEV-00I 에인헤랴르·장기 육성 | 미착수 |
+| DEV-00I 에인헤랴르·장기 육성 | READY_WITH_LIMITATIONS |
 | DEV-00J 콘텐츠·해금 조건 | 미착수 |
 | DEV-00K 오프라인·자동화 | 미착수 |
 | DEV-00L 저장·계정 | 미착수 |
@@ -36,7 +37,7 @@
 | DEV-00P 종합 감사 | 미착수 |
 | DEV-00Q 최종 통합·로드맵 | 미착수 |
 
-DEV-00I부터 각 단계는 사용자의 별도 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
+DEV-00J부터 각 단계는 사용자의 별도 명시 승인 후 진행한다. [PR #1](https://github.com/Raccoon26/Project-Idle-RPG/pull/1)은 심층 DEV-00Q 및 최종 사용자 검토까지 초안으로 유지한다.
 
 [DEV-00A 완료 보고](../research/deep-research/DEV-00A/DEV-00A-COMPLETION.md) · [기능 매트릭스](../research/deep-research/DEV-00A/FEATURE-MATRIX.csv) · [후속 연구 대기열](../research/deep-research/DEV-00A/FOLLOW-UP-RESEARCH.csv)
 
@@ -63,3 +64,7 @@ DEV-00G는 승인된 USB 체크아웃 `E:/Project-Idle-RPG`의 `99e3aea`에서 �
 DEV-00H는 승인 USB 체크아웃 `E:/Project-Idle-RPG`의 `69cd942`에서 진행했다. 규칙 44건과 출처 39건, A~G 인계 8건을 대조했다. E의 600초 다섯 전략 가운데 네 전략의 24단계 동점과 그중 세 전략의 540초 동점을 검증했다. 정수 점수·공동 순위·전체 유효 계정 대비 백분율·날짜별 독립 경쟁 및 보상 원장을 후보로 남겼다. 가상 전수 10Hz 월 비용은 참여 30%, DAU 1만 USD 5 및 100만 USD 286.03이며 실제 CPU·공유 할당은 검증 대기다. DEV-00I는 별도 승인 후 시작한다.
 
 [DEV-00H 완료 보고](../research/deep-research/DEV-00H/DEV-00H-COMPLETION.md) · [백분율](../research/deep-research/DEV-00H/PERCENTILE-CALCULATION.md) · [서버 비용](../research/deep-research/DEV-00H/SERVER-COST-ESTIMATION.md) · [독립 감사](../research/deep-research/DEV-00H/COVERAGE-AUDIT.md)
+
+DEV-00I는 승인 USB 체크아웃 E:/Project-Idle-RPG의 ca015ab6에서 진행했다. 공개 규칙 40건(공개/교차 확인 30), 출처 30건, A~H 인계 9건, 기존 기능 25·화면 15개를 대조했다. 일반 병사 50명과 분리 영웅 3명/보유 50 후보, 성장 및 I-A~E 생명주기, 원정·계승, 600초 공통 경쟁의 일반 성장 격리를 비교했다. 신규 무과금 30분 5년 I-B는 50명·최고 60레벨·잔액 48,786 및 최고 전력 1,446일 정체를 보였고 I-E 강제 은퇴 스트레스는 30은퇴·27계승·최고 13레벨이었다. 장기 성장 하락 및 잉여 재화 문제, 현행 원본 확률/수명·원정, 실제 기기·서버 및 최종 설계 수치는 검증/승인 대기다. DEV-00J의 별도 사용자 승인을 기다린다.
+
+[DEV-00I 완료 보고](../research/deep-research/DEV-00I/DEV-00I-COMPLETION.md) · [규칙](../research/deep-research/DEV-00I/HERO-RULE-MATRIX.csv) · [장기 계산](../research/deep-research/DEV-00I/LONG-TERM-HERO-RESULTS.csv) · [독립 감사](../research/deep-research/DEV-00I/COVERAGE-AUDIT.md) · [후속 연구](../research/deep-research/DEV-00I/FOLLOW-UP-RESEARCH.csv)
