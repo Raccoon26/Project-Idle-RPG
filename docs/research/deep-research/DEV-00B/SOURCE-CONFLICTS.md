@@ -1,0 +1,12 @@
+# 출처 차이·열람 범위
+
+| ID | 관찰된 차이 | 이번 판단 |
+|---|---|---|
+| BC01 | 초기 영문 6개 하단 아이콘과 일본어 진행본 7개. 주점 탭과 일부 상단 구성 다름 | 역사·해금 범위의 차이다. 현행 고정 순서로 단정하지 않는다. [B102](https://www.talkandroid.com/wp-content/uploads/2023/06/Screenshot_20230622-004044-461x1024.jpg) [B104](https://www.talkandroid.com/wp-content/uploads/2023/06/Screenshot_20230622-014729-1-461x1024.jpg) [B114](https://img.gamewith.jp/img/7b7515ad62e6b6bb63e7b93a1d2c7b8f.png) [B108](https://img.gamewith.jp/img/24656a95b1edca939eccea3349a2ae2a.png) [B109](https://img.gamewith.jp/img/3a840ccd1a172a3a47d35bbf0ac27e8e.png) |
+| BC02 | 계약 설명은 후보별 등장 확률을 말하지만 스틸은 등급별 가중치/배율/최종 확률만 판독 | 해당 프레임으로 병종별 표 행의 존재는 확정할 수 없다. 현행 병종별 표 범위 미확인으로 근거 범위 차이를 D에 이관. [S10](https://gamewith.jp/roguewithdead/555872) [S11](https://metaloreguide.com/ja/games/rogwiz/system/contract-gacha-guide) [B107](https://img.gamewith.jp/img/7bf3cbc15e9d249f74b379d9cb2624db.PNG) |
+| BC03 | 게임 옵션에 常時/1回/OFF 세 값이 있으나 편집 자료는 일부 진입을 확률로 설명 | 옵션 화면과 발동 판정은 다른 층이다. 常時가 확률 100%라고 해석하지 않는다. [B116](https://img.gamewith.jp/img/925ef4c29dcd55517a960c4f54fe1e23.png) [B003](https://gamewith.jp/roguewithdead/498302) [S05](https://rwtd-support.net/faq/ja/) |
+| BC04 | DEV-00A M15의 공개 회차 종료, 편집 공략은 마감 후 상설화 구입 효력을 설명 | 공개 행사 종료와 권한의 차이다. M15 ID는 그대로 두고 이번 모드 표에 상설 접근 근거를 추가했다. 두 기사의 운용 문구는 같은 편집 그룹이므로 현재 판매·권한의 실기 검증이 필요하다. [A02](https://prtimes.jp/main/html/rd/p/000000161.000045335.html) [A31](https://gamewith.jp/roguewithdead/587154) [S35](https://gamewith.jp/roguewithdead/594048) |
+| BC05 | 영어 초기 자료의 miles·표기 방식, 일본어 HUD의 km·대수 단위 | 지역·UI 형식으로 기록하고 경제 수식이나 물리 거리로 환산하지 않는다. [B102](https://www.talkandroid.com/wp-content/uploads/2023/06/Screenshot_20230622-004044-461x1024.jpg) [B105](https://img.gamewith.jp/img/4e39807d62b28456f407123ebbf1c0cd.png) [B108](https://img.gamewith.jp/img/24656a95b1edca939eccea3349a2ae2a.png) [S03](https://www.rwtd.net/tutorial) |
+| BC06 | 한국어 상품 페이지의 홍보 이미지와 지원 FAQ의 일본어 HUD 그림 | 공식 홍보 이미지는 클라이언트 화면 위치 증거에서 제외했다. FAQ의 그림 언어는 일본어로 등록. [A49](https://play.google.com/store/apps/details?id=net.room6.horizon&hl=ko) [B117](https://play-lh.googleusercontent.com/YronIvFxGdlzlhnVqDWkQYIaYNnF4T-UcfJOOobmAr0uNBGOCzb2aXph0sp9F56QQAKldUIYmbEM5QkuVo220g=w526-h296) [S37](https://rwtd-support.net/faq/ko/) [B110](https://rwtd-support.net/img/6_0.png) |
+
+공식 X는 공개 접근 오류가 있었다. 공식/초반/고난도 영상은 웹 열람 오류 또는 브라우저 이동 시간 초과로 재생 구간을 검증하지 못했다. 화면의 상세를 영상 제목·설명으로 확정하지 않았으며 타임스탬프를 기록한 검증 영상은 0건이다. 영어 공략·공식 영문 패치와 한국어 FAQ·제품 원문을 사용했으며 유효한 최신 영어 독립 위키나 한국어 심층 UI 화면 원문은 확보하지 못했다. 저장소에 원본 영상·이미지 파일을 넣지 않았다.

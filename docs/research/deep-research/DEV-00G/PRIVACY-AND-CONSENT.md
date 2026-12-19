@@ -1,0 +1,9 @@
+# 광고·동의·아동 보호
+
+Apple ATT는 앱·웹을 가로지르는 추적과 식별자 접근의 조건이다. 추적 동의를 기능·보상의 자격으로 격려하거나 강제하지 않는다. Google UMP는 지역별 동의 요구와 다시 열 수 있는 개인정보 옵션을 제공한다. ATT와 CMP는 목적이 달라 한쪽 허용을 다른 쪽의 승낙으로 간주하지 않는다. 비개인맞춤 또는 제한 광고도 자동으로 모든 동의·추적 규범을 충족한다고 볼 수 없다. 플랫폼/네트워크가 요청을 허용하면 가능한 광고를 제공하고, 미동의·오프라인·no-fill에도 0회 기본 모드와 무료 경로를 유지한다. [Apple 개인정보](https://developer.apple.com/support/user-privacy-and-data-use/) · [Google UMP](https://developers.google.com/admob/android/privacy) · [Google 지역 동의 안내](https://developers.google.com/admob/android/privacy/gdpr)
+
+아동이나 연령 미확인 사용자가 포함될 경우 Google Families의 대상 분기와 자가 인증 SDK, 개인맞춤 제한 및 적절한 광고 콘텐츠를 확인한다. Apple Kids Category와 제3자 광고·분석의 적용 요건은 별도다. 원본의 9+ 등급은 우리 앱의 타겟 연령이나 정책 적합성 결론이 아니다. 처음 실행에서 연령·지역·동의가 미확정이면 기본 광고 요청 상태를 유지하고, 허용 조건이 생기면 SDK 초기화 정책으로 연계한다. 출시 타겟에 따라 광고 없는 경로도 검토한다. [Google Families](https://support.google.com/googleplay/android-developer/answer/9893335?hl=en) · [Apple 심사 지침](https://developer.apple.com/app-store/review/guidelines/)
+
+스토어 공개 항목은 광고 SDK와 모든 미디에이션 파트너, 분석·권리·로그의 가명 단위 식별, 공유와 삭제 전파, 보존 기간을 포함한다. 플레이 설정에서 동의를 철회할 수 있고 권한 변화 후 다음 광고 요청에서 반영한다. 계정 생성 시 앱/웹 삭제 요청 경로, 정책에 따른 최소 거래 기록 보존과 사용자 고지를 정리한다. 광고 식별자·원본 영수증·실명은 지급 원장의 일반 로그에 남기지 않는다. [Apple App Privacy](https://developer.apple.com/app-store/app-privacy-details/) · [Google 데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) · [Google 삭제 요구](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en)
+
+DEV-00O에서 미국 COPPA, EU GDPR, 일본 APPI, 한국 개인정보보호법과 소비자 보호 조건을 실제 대상 연령·국가 및 공급자 계약으로 검토한다. 개인정보 보호 규제와 스토어 정책의 법적 적합성은 이번 단계에서 판정하지 않는다. [FTC 원문](https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa) · [EU GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) · [일본 PPC](https://www.ppc.go.jp/en/legal/) · [한국 개인정보보호위원회](https://www.pipc.go.kr/eng/index.do)

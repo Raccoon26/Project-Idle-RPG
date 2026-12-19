@@ -1,0 +1,8 @@
+"feature_id","name","verification_status","screen_ids","source_ids","related_dev00a_feature_ids","follow_up","unknowns"
+"FEATURE-RECRUIT-021","추가 추첨 바로가기","VERIFIED","SCREEN-RECRUIT-002","B106 S10","FEATURE-RECRUIT-001 FEATURE-RECRUIT-005","DEV-00D","한 결과를 본 상태에서 다시 코인 계약으로 가는 버튼 확인. 내부 확정·과금 순서 미확인"
+"FEATURE-SERVICE-024","전투 연출·정보와 화질 조정","VERIFIED","SCREEN-SETTINGS-004","S05 B116","FEATURE-SERVICE-001","DEV-00K","피해 텍스트, 연출, 코인/EXP, 보스 외 HP, 화질 조정의 기능 단위"
+"FEATURE-SERVICE-025","획득된 희귀 아티팩트 연출 스킵","VERIFIED","SCREEN-SETTINGS-002","B116 S08","FEATURE-REBIRTH-005 FEATURE-SERVICE-001","DEV-00F","화면에서 등급별 ON/OFF. 최초 발견이나 다른 등급 적용은 미확인"
+"FEATURE-SERVICE-026","상점 광고 보기 배지 표시 제어","VERIFIED","SCREEN-SETTINGS-002","B116","FEATURE-MONETIZATION-001 FEATURE-SERVICE-001","DEV-00G","광고 제거 권한과 구별되는 표시 설정"
+"FEATURE-SERVICE-027","캐릭터 표현 유형 선택","VERIFIED","SCREEN-CORE-003","B101 S15","FEATURE-CORE-002 FEATURE-SERVICE-021","DEV-00M","2023 영어 화면 기준, 현행 초기 선택 및 설정 위치 미확인"
+"FEATURE-SERVICE-028","일반 요리 탭과 버프 조리","CORROBORATED","SCREEN-ECONOMY-004","B104 B114 B011","FEATURE-SERVICE-022 FEATURE-ECONOMY-001","DEV-00E","일반 요리 화면의 존재·기능, 협업 EX 전용 요리와 별개"
+"FEATURE-MONETIZATION-015","던전밥 협업 EX 상설화 권한","ESTIMATED","SCREEN-SHOP-003","A31 S35","FEATURE-MONETIZATION-012 FEATURE-SERVICE-022","DEV-00G","공략에서 상품·마감 후 입장을 설명. 인앱 영수증·권한 반영 및 현재 판매는 미확인"

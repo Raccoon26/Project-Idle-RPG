@@ -1,0 +1,100 @@
+{
+  "seed": 2957813407,
+  "durationSeconds": 600,
+  "frequencies": [
+    10,
+    20
+  ],
+  "retries": [
+    1,
+    2,
+    3
+  ],
+  "syntheticPlayers": 4096,
+  "rewardParticipants": [
+    10,
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "rankPopulation": [
+    0,
+    1,
+    2,
+    10,
+    100,
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "rewardDays": [
+    30,
+    90,
+    365
+  ],
+  "bandsBp": [
+    10,
+    100,
+    500,
+    1000,
+    2500,
+    5000,
+    10000
+  ],
+  "rewardTokens": [
+    12,
+    10,
+    8,
+    7,
+    5,
+    4,
+    3
+  ],
+  "economicAltMarks": [
+    10,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3
+  ],
+  "dau": [
+    100,
+    1000,
+    5000,
+    10000,
+    50000,
+    100000,
+    500000,
+    1000000
+  ],
+  "participation": [
+    0.1,
+    0.3,
+    0.5,
+    0.8
+  ],
+  "attemptFinish": 0.92,
+  "networkMultiplier": 1.08,
+  "listingViews": 2,
+  "rewardClaims": 0.7,
+  "proofAverageBytes": 6144,
+  "r2StorageGbPrice": 0.0185,
+  "apiCpuMs": 3,
+  "replayCpuMs10": 45,
+  "replayCpuMs20": 90,
+  "replayCpuMsStress": 200,
+  "queueRetry": 0.08,
+  "dataRetentionDays": 30,
+  "proofRetentionDays": 14,
+  "logSample": 0.02,
+  "utcHour": 0,
+  "jstUtcHour": 15,
+  "submitGraceSeconds": 180,
+  "logBytes": 600,
+  "peakFraction": 0.25,
+  "peakSeconds": 900
+}

@@ -1,0 +1,4 @@
+id,observation_ids,base_kei,proc_multiplier,crit_multiplier,reported_gai,expected_gai,expected_abs_delta,source_id
+P01,O07 O08,1073,100,1,10.7,10.73,0.03,C02
+P02,O07 O09 O10,1073,100,286.5,3086,3074.145,11.855,C02
+P03,O07 O09 O10,1073,100,287.5,3086,3084.875,1.125,C02
